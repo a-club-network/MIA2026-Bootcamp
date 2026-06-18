@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Florida — Каталог мест</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ocean:#1C3A4F;--gold:#C49A45;--sand:#F2EDE4;
+  --ivory:#FAFAF7;--soft:#E8E2D9;--muted:#6B6B60;--ink:#1A1A18;
+}
+html{scroll-behavior:smooth}
+body{
+  background:var(--ivory);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-weight:300;font-size:14px;line-height:1.7
+}
+
+/* HERO */
+.hero{background:var(--ocean);padding:64px 32px 48px;text-align:center}
+.eyebrow{font-size:10px;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.hero h1{font-size:clamp(32px,6vw,58px);font-weight:300;color:#FAFAF7;line-height:1.1;font-style:italic}
+.hero-sub{margin-top:14px;font-size:12px;color:rgba(250,250,247,.4);letter-spacing:.1em}
+.gold-line{width:40px;height:2px;background:var(--gold);margin:24px auto 0}
+
+/* SECTION DIVIDER */
+.sec{background:var(--ocean);padding:48px 32px 40px;text-align:center}
+.sec h2{font-size:clamp(20px,3.5vw,30px);font-weight:300;color:#FAFAF7;font-style:italic}
+
+/* PLACE */
+.place{border-bottom:1px solid var(--soft)}
+.place-img{width:100%;height:380px;object-fit:cover;display:block;background:#ddd}
+.place-inner{max-width:1000px;margin:0 auto;padding:32px 32px 40px}
+.place-loc{font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.place-title{font-size:clamp(24px,4vw,38px);font-weight:300;color:var(--ocean);line-height:1.15;margin-bottom:4px}
+.place-sub{font-size:13px;color:var(--muted);font-style:italic;margin-bottom:20px}
+.place-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:24px}
+.desc p{font-size:14px;color:#444;line-height:1.8;margin-bottom:10px}
+.act-label{font-size:9px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.act{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--soft)}
+.act:last-child{border:none}
+.act-icon{font-size:17px;flex-shrink:0;margin-top:1px}
+.act strong{display:block;font-size:13px;font-weight:500;color:var(--ocean);margin-bottom:2px}
+.act span{font-size:12px;color:var(--muted);line-height:1.5}
+
+/* RATING BADGE */
+.rating{display:inline-flex;align-items:center;gap:6px;background:var(--sand);
+  padding:4px 12px;font-size:12px;color:var(--ocean);margin-bottom:16px;font-weight:500}
+.rating-star{color:var(--gold)}
+
+/* TRANSPORT */
+.transport{background:var(--sand);padding:28px 32px;max-width:1000px;margin:0 auto 8px;
+  display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.tr-item{display:flex;gap:14px;align-items:flex-start}
+.tr-icon{font-size:22px;flex-shrink:0}
+.tr-title{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ocean);margin-bottom:4px}
+.tr-desc{font-size:12px;color:var(--muted);line-height:1.6}
+.tr-time{display:inline-block;margin-top:5px;font-size:11px;font-weight:600;color:var(--gold)}
+
+/* PHOTO ROW */
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;
+  max-width:1000px;margin:0 auto;padding:0 0 40px}
+.photos img{width:100%;height:160px;object-fit:cover;display:block;background:#ddd}
+
+footer{background:var(--ocean);color:rgba(250,250,247,.3);
+  text-align:center;padding:32px;font-size:11px;letter-spacing:.1em}
+
+@media(max-width:700px){
+  .place-img{height:240px}
+  .place-grid{grid-template-columns:1fr}
+  .transport{grid-template-columns:1fr}
+  .photos img{height:110px}
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="eyebrow">Florida · Каталог мест</div>
+  <h1>Три направления.<br>Семь историй.</h1>
+  <p class="hero-sub">Майами &nbsp;·&nbsp; Редленд &nbsp;·&nbsp; Палм-Бич</p>
+  <div class="gold-line"></div>
+</div>
+
+<!-- ────────────────────────────────── -->
+<!--  МАЙАМИ                            -->
+<!-- ────────────────────────────────── -->
+<div class="sec">
+  <div class="eyebrow">Направление 01</div>
+  <h2>Майами — Vizcaya & Редленд</h2>
+</div>
+
+<!-- 01 VIZCAYA -->
+<div class="place">
+  <img class="place-img" loading="lazy"
+    src="https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=1000&q=70&fit=crop"
+    alt="Vizcaya Museum & Gardens">
+  <div class="place-inner">
+    <div class="place-loc">Майами · Coconut Grove</div>
+    <div class="place-title">01 &nbsp;Vizcaya Museum & Gardens</div>
+    <div class="place-sub">Европейская вилла 1916 года на берегу Бискайского залива</div>
+    <div class="rating"><span class="rating-star">★</span> 4.7 &nbsp;·&nbsp; 16 000+ отзывов</div>
+
+    <div class="place-grid">
+      <div class="desc">
+        <p>Вилла построена в 1916 году промышленником Джеймсом Декерингом в стиле итальянского ренессанса: 34 комнаты с оригинальной обстановкой, скульптурные сады, фонтаны и открытая терраса прямо над водой.</p>
+        <p>Нью-Йорк Таймс при открытии назвал это «одним из красивейших частных домов Америки». Для иностранных гостей — одно из первых и самых сильных впечатлений от Флориды.</p>
+        <p>Вечером сады можно арендовать для закрытых мероприятий — именно тогда место раскрывается по-настоящему.</p>
+      </div>
+      <div>
+        <div class="act-label">Что здесь можно сделать</div>
+        <div class="act"><div class="act-icon">🏛️</div><div><strong>Guided тур по вилле</strong><span>История Декеринга, эпоха Gilded Age, 34 зала с оригинальной обстановкой</span></div></div>
+        <div class="act"><div class="act-icon">🌿</div><div><strong>Прогулка по садам</strong><span>Итальянские скульптурные сады, лабиринты, виды на залив — 45–60 минут</span></div></div>
+        <div class="act"><div class="act-icon">🍹</div><div><strong>Cocktail reception на террасе</strong><span>Закрытая терраса над водой — идеально в золотой час заката</span></div></div>
+        <div class="act"><div class="act-icon">🕯️</div><div><strong>Ужин в садах</strong><span>Закрытое мероприятие под открытым небом — среди фонтанов и скульптур</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="photos">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=70&fit=crop" alt="Vizcaya garden">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=400&q=70&fit=crop" alt="Vizcaya terrace">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=70&fit=crop" alt="Vizcaya bay view">
+  </div>
+</div>
+
+<!-- 02 PATCH OF HEAVEN -->
+<div class="place">
+  <img class="place-img" loading="lazy"
+    src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=1000&q=70&fit=crop"
+    alt="Patch of Heaven Sanctuary">
+  <div class="place-inner">
+    <div class="place-loc">Редленд · Майами-Дейд</div>
+    <div class="place-title">02 &nbsp;Patch of Heaven Sanctuary</div>
+    <div class="place-sub">Скрытый тропический рай в 40 минутах от Майами</div>
+    <div class="rating"><span class="rating-star">★</span> 4.7 &nbsp;·&nbsp; 597 отзывов</div>
+
+    <div class="place-grid">
+      <div class="desc">
+        <p>Частное тропическое убежище в Редленд — кои-пруды, орхидейные сады, конюшни с редкими лошадьми, буддийские скульптуры и тропические тропинки. Гости пишут: «Похоже на Бали, но в Майами».</p>
+        <p>Используется для частных retreat-программ, свадеб и корпоративных мероприятий. Природная акустика и зелёный полог создают атмосферу, которую невозможно воспроизвести в отеле.</p>
+        <p>Для международных гостей — та «другая Флорида», о существовании которой они не подозревали.</p>
+      </div>
+      <div>
+        <div class="act-label">Что здесь можно сделать</div>
+        <div class="act"><div class="act-icon">🧘</div><div><strong>Медитация под пальмами</strong><span>Guided meditation в тропическом окружении — живые звуки, натуральный свет</span></div></div>
+        <div class="act"><div class="act-icon">🌺</div><div><strong>Йога на рассвете или закате</strong><span>Открытые площадки среди деревьев — для групп до 40 человек с инструктором</span></div></div>
+        <div class="act"><div class="act-icon">🌿</div><div><strong>Guided тур по территории</strong><span>Редкие тропические растения, кои-пруды, лошади, орхидеи</span></div></div>
+        <div class="act"><div class="act-icon">🥂</div><div><strong>Ужин под открытым небом</strong><span>Длинные столы в тропических аллеях — со свечами и живой музыкой</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="photos">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&q=70&fit=crop" alt="tropical forest">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=400&q=70&fit=crop" alt="tropical garden">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1504701954957-2010ec3bcec1?w=400&q=70&fit=crop" alt="tropical sanctuary">
+  </div>
+</div>
+
+<!-- ────────────────────────────────── -->
+<!--  ПАЛМ-БИЧ                          -->
+<!-- ────────────────────────────────── -->
+<div class="sec">
+  <div class="eyebrow">Направление 02</div>
+  <h2>Палм-Бич — Old Money Florida</h2>
+</div>
+
+<!-- TRANSPORT -->
+<div class="transport">
+  <div class="tr-item">
+    <div class="tr-icon">🚌</div>
+    <div>
+      <div class="tr-title">Автобус из Брикеля</div>
+      <div class="tr-desc">Групповой трансфер через I-95, удобно для всей группы сразу.</div>
+      <span class="tr-time">~1 ч 30 мин</span>
+    </div>
+  </div>
+  <div class="tr-item">
+    <div class="tr-icon">🚂</div>
+    <div>
+      <div class="tr-title">Brightline — скоростной поезд</div>
+      <div class="tr-desc">Из MiamiCentral до West Palm Beach. SELECT-класс: просторные кресла, бар, розетки. Каждый час.</div>
+      <span class="tr-time">~1 ч 15 мин · от $39</span>
+    </div>
+  </div>
+</div>
+
+<!-- 03 FLAGLER MUSEUM -->
+<div class="place">
+  <img class="place-img" loading="lazy"
+    src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1000&q=70&fit=crop"
+    alt="Flagler Museum">
+  <div class="place-inner">
+    <div class="place-loc">Палм-Бич · Whitehall Way</div>
+    <div class="place-title">03 &nbsp;Flagler Museum — Whitehall</div>
+    <div class="place-sub">Особняк основателя современной Флориды · 1902 год · 55 залов</div>
+    <div class="rating"><span class="rating-star">★</span> 4.8 &nbsp;·&nbsp; 2 900+ отзывов</div>
+
+    <div class="place-grid">
+      <div class="desc">
+        <p>Генри Флаглер построил Флориду буквально: проложил железную дорогу от Джексонвилла до Ки-Уэста, основал Палм-Бич и Майами как курортные города, и возвёл этот особняк в 1902 году как свадебный подарок своей жене.</p>
+        <p>55 комнат, каждая в своём стиле: французский Людовик XV, итальянский ренессанс, испанское барокко. Нью-Йорк Таймс назвал его «самым совершенным домом в мире» при открытии.</p>
+        <p>Внутрь можно войти — в отличие от Mar-a-Lago. Это и есть разница между деньгами, которые хотят произвести впечатление, и деньгами, которым это уже не нужно.</p>
+      </div>
+      <div>
+        <div class="act-label">Что здесь можно сделать</div>
+        <div class="act"><div class="act-icon">🎩</div><div><strong>Экскурсия по особняку</strong><span>История Флориды через историю одного человека — рассказ о том, как строился штат</span></div></div>
+        <div class="act"><div class="act-icon">🚂</div><div><strong>Приватный вагон Флаглера</strong><span>Оригинальный личный железнодорожный вагон на территории — уникальный артефакт эпохи</span></div></div>
+        <div class="act"><div class="act-icon">🏛️</div><div><strong>Grand Hall и сады</strong><span>Мраморные колонны, расписные потолки, виды на воду — открыто для фото</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="photos">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=400&q=70&fit=crop" alt="Flagler mansion hall">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=400&q=70&fit=crop" alt="Gilded Age interior">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=70&fit=crop" alt="Flagler exterior">
+  </div>
+</div>
+
+<!-- 04 THE BREAKERS -->
+<div class="place">
+  <img class="place-img" loading="lazy"
+    src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1000&q=70&fit=crop"
+    alt="The Breakers Palm Beach">
+  <div class="place-inner">
+    <div class="place-loc">Палм-Бич · Ocean Avenue</div>
+    <div class="place-title">04 &nbsp;The Breakers Palm Beach</div>
+    <div class="place-sub">Легендарный отель с 1896 года — итальянский ренессанс на берегу Атлантики</div>
+    <div class="rating"><span class="rating-star">★</span> 4.8 &nbsp;·&nbsp; 6 300+ отзывов</div>
+
+    <div class="place-grid">
+      <div class="desc">
+        <p>The Breakers открылся в 1896 году по инициативе Генри Флаглера. Нынешнее здание — 1926 года, спроектировано теми же архитекторами, что строили Виллу Медичи в Риме. Потолки расписаны итальянскими мастерами.</p>
+        <p>За 130 лет здесь останавливались 5 американских президентов, члены королевских семей, ведущие финансисты мира. Отель до сих пор принадлежит потомкам Флаглера — Henry Morrison Flagler Estate.</p>
+        <p>Это не просто отель. Это ориентир. Место, по которому измеряется Палм-Бич.</p>
+      </div>
+      <div>
+        <div class="act-label">Что здесь можно сделать</div>
+        <div class="act"><div class="act-icon">🏰</div><div><strong>Прогулка по отелю</strong><span>Grand Lobby, расписные потолки, галерея портретов, выход к океану</span></div></div>
+        <div class="act"><div class="act-icon">🍽️</div><div><strong>Обед в The Seafood Bar или HMF</strong><span>The Seafood Bar — знаменитый ресторан с видом на океан; HMF — коктейльный бар в Grand Lobby</span></div></div>
+        <div class="act"><div class="act-icon">🌊</div><div><strong>Частный пляж Атлантики</strong><span>Один из немногих приватных пляжей Палм-Бич — шезлонги, кабаны, бар у воды</span></div></div>
+        <div class="act"><div class="act-icon">🤝</div><div><strong>Деловые переговоры</strong><span>Private dining rooms и переговорные — для встреч, которые говорят сами за себя</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="photos">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=400&q=70&fit=crop" alt="hotel lobby">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400&q=70&fit=crop" alt="ocean resort">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1499793983690-e29da59ef1c2?w=400&q=70&fit=crop" alt="beachfront">
+  </div>
+</div>
+
+<!-- 05 WORTH AVENUE -->
+<div class="place">
+  <img class="place-img" loading="lazy"
+    src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=1000&q=70&fit=crop"
+    alt="Worth Avenue Palm Beach">
+  <div class="place-inner">
+    <div class="place-loc">Палм-Бич · Worth Avenue</div>
+    <div class="place-title">05 &nbsp;Worth Avenue & Vias</div>
+    <div class="place-sub">Самая красивая улица Флориды — и атмосфера «старых денег» в чистом виде</div>
+    <div class="rating"><span class="rating-star">★</span> 4.8 &nbsp;·&nbsp; «как европейский город»</div>
+
+    <div class="place-grid">
+      <div class="desc">
+        <p>Worth Avenue — четыре квартала испанско-мавританской архитектуры 1920-х годов, спроектированной Аддисоном Мизнером. Арки, патио, фонтаны, цветущие апельсиновые деревья — и бутики Hermès, Cartier, Gucci, Chanel.</p>
+        <p>Главная особенность — Vias: узкие крытые переходы между магазинами с галереями, кофейнями и ресторанами, о которых не знают случайные туристы.</p>
+        <p>Это не торговая улица. Это архитектурный заповедник, который просто дорого одет.</p>
+      </div>
+      <div>
+        <div class="act-label">Что здесь можно сделать</div>
+        <div class="act"><div class="act-icon">🚶</div><div><strong>Прогулка по Vias</strong><span>Крытые дворики, фонтаны, скрытые галереи — то, чего не видят с улицы</span></div></div>
+        <div class="act"><div class="act-icon">🛍️</div><div><strong>Шопинг</strong><span>Hermès, Cartier, Chanel, Gucci и локальные ювелирные бутики</span></div></div>
+        <div class="act"><div class="act-icon">🍸</div><div><strong>Коктейли в золотой час</strong><span>Несколько rooftop-террас на Worth Ave — с видом на улицу при закате</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="photos">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=400&q=70&fit=crop" alt="luxury shopping">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=70&fit=crop" alt="Palm Beach evening">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=70&fit=crop" alt="Worth Avenue architecture">
+  </div>
+</div>
+
+<!-- 06 LAKE TRAIL -->
+<div class="place">
+  <img class="place-img" loading="lazy"
+    src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=1000&q=70&fit=crop"
+    alt="Palm Beach Lake Trail">
+  <div class="place-inner">
+    <div class="place-loc">Палм-Бич · Lake Worth Lagoon</div>
+    <div class="place-title">06 &nbsp;Palm Beach Lake Trail</div>
+    <div class="place-sub">5,5 миль вдоль воды и особняков — лучший способ почувствовать Палм-Бич</div>
+    <div class="rating"><span class="rating-star">★</span> 4.8 &nbsp;·&nbsp; «самый красивый маршрут в округе»</div>
+
+    <div class="place-grid">
+      <div class="desc">
+        <p>Lake Trail — пешеходная и велосипедная дорожка вдоль берега Lake Worth Lagoon, с видом на особняки Палм-Бич с одной стороны и тихую воду с другой.</p>
+        <p>Здесь становится понятен масштаб местного богатства: дома по 30–80 миллионов долларов, каждый в своём архитектурном стиле. Маршрут проходит мимо The Breakers и Flagler Museum.</p>
+        <p>Лучшее время — утро или час перед закатом, когда свет ложится на воду и фасады.</p>
+      </div>
+      <div>
+        <div class="act-label">Что здесь можно сделать</div>
+        <div class="act"><div class="act-icon">🚶</div><div><strong>Пешая или велопрогулка</strong><span>30–60 минут в одну сторону, велосипеды напрокат рядом. Маршрут без машин</span></div></div>
+        <div class="act"><div class="act-icon">🏡</div><div><strong>«Урок» про американские состояния</strong><span>Каждый дом — история. Для деловой аудитории это самая наглядная экскурсия</span></div></div>
+        <div class="act"><div class="act-icon">📷</div><div><strong>Фотосессия на рассвете или закате</strong><span>Один из лучших «открыточных» видов Флориды — вода, пальмы, особняки</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="photos">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1508193638397-1c4234db14d8?w=400&q=70&fit=crop" alt="waterfront trail">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&q=70&fit=crop" alt="Palm Beach lagoon">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=400&q=70&fit=crop" alt="sunset walk">
+  </div>
+</div>
+
+<!-- 07 SUNSET CRUISE -->
+<div class="place">
+  <img class="place-img" loading="lazy"
+    src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=1000&q=70&fit=crop"
+    alt="Sunset Cruise Intracoastal">
+  <div class="place-inner">
+    <div class="place-loc">West Palm Beach · Intracoastal Waterway</div>
+    <div class="place-title">07 &nbsp;Закатный круиз по Intracoastal</div>
+    <div class="place-sub">Особняки, Mar-a-Lago и закат над водой — с борта яхты</div>
+    <div class="rating"><span class="rating-star">★</span> 4.9 &nbsp;·&nbsp; 2 100+ отзывов · Visit Palm Beach</div>
+
+    <div class="place-grid">
+      <div class="desc">
+        <p>Intracoastal Waterway разделяет Палм-Бич и West Palm Beach. Именно с воды открываются лучшие виды: особняки, яхты, частные причалы — и Mar-a-Lago, который снаружи можно увидеть только так.</p>
+        <p>Закатный круиз — 1,5–2 часа на катамаране или частной яхте. Для группы до 40 человек — с шампанским и гидом. Момент, когда солнце садится над водой, производит впечатление на всех без исключения.</p>
+        <p>Оператор Hakuna Matata / Motunui by Visit Palm Beach — рейтинг 4.9 на основе 2 100+ отзывов.</p>
+      </div>
+      <div>
+        <div class="act-label">Что здесь можно сделать</div>
+        <div class="act"><div class="act-icon">🛥️</div><div><strong>Частный закатный круиз</strong><span>1,5–2 часа — champagne reception, вид на особняки и Mar-a-Lago с воды</span></div></div>
+        <div class="act"><div class="act-icon">🏰</div><div><strong>Вид на Mar-a-Lago с воды</strong><span>Клуб Трампа виден только с Intracoastal — как его видят хозяева яхт</span></div></div>
+        <div class="act"><div class="act-icon">🌅</div><div><strong>Золотой час и коктейли</strong><span>Закат над водой с бокалом в руке — финальный аккорд дня в Палм-Бич</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="photos">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1518479088-44a2a9ae3d8f?w=400&q=70&fit=crop" alt="intracoastal waterway">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=400&q=70&fit=crop" alt="sunset water">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400&q=70&fit=crop" alt="golden hour cruise">
+  </div>
+</div>
+
+<footer>Florida &nbsp;·&nbsp; Miami · Redland · Palm Beach &nbsp;·&nbsp; Каталог для международных гостей</footer>
+
+</body>
+</html>
